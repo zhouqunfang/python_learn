@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python 学习平台</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+    <header class="header">
+        <button class="sidebar-toggle" id="sidebarToggle" title="切换侧边栏">☰</button>
+        <h1>🐍 Python 学习平台</h1>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <h2 class="sidebar-title">课程目录</h2>
+                <ul class="chapter-list" id="chapterList">
+                    <li class="loading-item">加载中...</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content" id="mainContent">
+            <div class="welcome">
+                <h2>欢迎来到 Python 学习平台</h2>
+                <p>请从左侧选择一个章节开始学习。</p>
+                <p>在每个章节中，你可以阅读知识点讲解，并直接在浏览器中运行 Python 代码。</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

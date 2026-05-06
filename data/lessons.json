@@ -1,0 +1,437 @@
+{
+  "lessons": [
+    {
+      "id": "ch01",
+      "title": "第一章：Python 入门",
+      "order": 1,
+      "sections": [
+        {
+          "id": "ch01-s01",
+          "title": "1.1 认识 Python",
+          "content": "## 什么是 Python？\n\nPython 是一种**高级编程语言**，由 Guido van Rossum 于 1991 年发布。它的设计哲学强调**代码的可读性**和**简洁的语法**。\n\n### Python 的特点\n\n- 🎯 **简洁易读**：语法接近自然语言，非常适合编程初学者\n- 🚀 **功能强大**：拥有丰富的标准库和第三方库\n- 🌍 **跨平台**：可以在 Windows、macOS、Linux 上运行\n- 🔥 **应用广泛**：Web 开发、数据科学、人工智能、自动化脚本等\n\n### 你的第一个 Python 程序\n\n在 Python 中，使用 `print()` 函数可以在屏幕上输出内容：",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "print('你好，Python！')\nprint('欢迎来到编程世界！')"
+            }
+          ]
+        },
+        {
+          "id": "ch01-s02",
+          "title": "1.2 Python 的注释",
+          "content": "## 注释\n\n**注释**是对代码的解释说明，Python 解释器会忽略注释内容。注释的作用是让代码更容易理解。\n\n### 单行注释\n\n使用 `#` 开头，从 `#` 到行末的内容都是注释。\n\n### 多行注释\n\n使用三个引号 `'''` 或 `\"\"\"` 包裹多行注释内容。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 这是一个单行注释\nprint('这行代码会执行')  # 这也是注释\n\n'''\n这是一个\n多行注释\n'''\n\nprint('注释不会影响程序运行')"
+            }
+          ]
+        },
+        {
+          "id": "ch01-s03",
+          "title": "1.3 基本输入输出",
+          "content": "## 输入与输出\n\n### 输出：print()\n\n`print()` 函数用于向屏幕输出内容，可以输出字符串、数字、变量等。\n\n### 输入：input()\n\n`input()` 函数用于从键盘获取用户输入。注意：`input()` 获取的内容始终是**字符串类型**。\n\n> ⚠️ 在以下练习框中，`input()` 不会等待你输入，你可以直接修改代码中的值来模拟输入效果。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 输出不同类型的数据\nprint('Hello')\nprint(42)\nprint(3.14)\n\n# 多个内容用逗号分隔\nprint('答案是', 42)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "第二章：变量与数据类型",
+      "order": 2,
+      "sections": [
+        {
+          "id": "ch02-s01",
+          "title": "2.1 变量",
+          "content": "## 变量\n\n**变量**是用来存储数据的容器。在 Python 中，你不需要声明变量类型，直接赋值即可使用。\n\n### 变量命名规则\n\n- 只能包含字母、数字和下划线\n- 不能以数字开头\n- 区分大小写（`name` 和 `Name` 是不同变量）\n- 不能使用 Python 关键字（如 `if`、`for`、`class` 等）",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 创建变量\nname = '小明'\nage = 25\nscore = 95.5\n\nprint('姓名:', name)\nprint('年龄:', age)\nprint('分数:', score)\n\n# 变量可以重新赋值\nage = 26\nprint('新年龄:', age)"
+            }
+          ]
+        },
+        {
+          "id": "ch02-s02",
+          "title": "2.2 基本数据类型",
+          "content": "## Python 的基本数据类型\n\n| 类型 | 关键字 | 示例 | 说明 |\n|------|--------|------|------|\n| 整数 | `int` | `42`, `-10` | 没有小数点的数字 |\n| 浮点数 | `float` | `3.14`, `-0.5` | 带小数点的数字 |\n| 字符串 | `str` | `'hello'` | 文本数据 |\n| 布尔值 | `bool` | `True`, `False` | 真或假 |\n\n使用 `type()` 函数可以查看变量的类型。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "a = 100\nb = 3.14\nc = 'Python'\nd = True\n\nprint('a 的类型:', type(a))\nprint('b 的类型:', type(b))\nprint('c 的类型:', type(c))\nprint('d 的类型:', type(d))"
+            }
+          ]
+        },
+        {
+          "id": "ch02-s03",
+          "title": "2.3 类型转换",
+          "content": "## 类型转换\n\n使用 `int()`、`float()`、`str()`、`bool()` 函数可以在不同类型之间转换。\n\n注意：不能将非数字字符串转换为整数（如 `int('abc')` 会报错）。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 字符串转数字\nnum_str = '123'\nnum = int(num_str)\nprint(num + 1)  # 124\n\n# 数字转字符串\nage = 18\nage_str = str(age)\nprint('我今年' + age_str + '岁')\n\n# 整数转浮点数\nx = 10\nprint(float(x))  # 10.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "第三章：运算符与表达式",
+      "order": 3,
+      "sections": [
+        {
+          "id": "ch03-s01",
+          "title": "3.1 算术运算符",
+          "content": "## 算术运算符\n\n| 运算符 | 说明 | 示例 |\n|--------|------|------|\n| `+` | 加法 | `3 + 2` → `5` |\n| `-` | 减法 | `3 - 2` → `1` |\n| `*` | 乘法 | `3 * 2` → `6` |\n| `/` | 除法 | `3 / 2` → `1.5` |\n| `//` | 整除 | `3 // 2` → `1` |\n| `%` | 取余 | `3 % 2` → `1` |\n| `**` | 幂运算 | `3 ** 2` → `9` |",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "a = 17\nb = 5\n\nprint('加法:', a + b)\nprint('减法:', a - b)\nprint('乘法:', a * b)\nprint('除法:', a / b)\nprint('整除:', a // b)\nprint('取余:', a % b)\nprint('幂运算:', 2 ** 10)"
+            }
+          ]
+        },
+        {
+          "id": "ch03-s02",
+          "title": "3.2 比较运算符",
+          "content": "## 比较运算符\n\n比较运算符用于比较两个值，结果是一个**布尔值**（`True` 或 `False`）。\n\n| 运算符 | 说明 |\n|--------|------|\n| `==` | 等于 |\n| `!=` | 不等于 |\n| `>` | 大于 |\n| `<` | 小于 |\n| `>=` | 大于等于 |\n| `<=` | 小于等于 |",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "x = 10\ny = 20\n\nprint('x == y:', x == y)\nprint('x != y:', x != y)\nprint('x > y:', x > y)\nprint('x < y:', x < y)\nprint('x >= 10:', x >= 10)\nprint('y <= 15:', y <= 15)"
+            }
+          ]
+        },
+        {
+          "id": "ch03-s03",
+          "title": "3.3 逻辑运算符",
+          "content": "## 逻辑运算符\n\n| 运算符 | 说明 | 示例 |\n|--------|------|------|\n| `and` | 与（两个都为 True 才为 True） | `True and False` → `False` |\n| `or` | 或（有一个为 True 就为 True） | `True or False` → `True` |\n| `not` | 非（取反） | `not True` → `False` |",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "age = 22\nhas_id = True\n\n# and: 两个条件都满足\nprint('可以进入:', age >= 18 and has_id)\n\n# or: 满足一个条件即可\nis_weekend = True\nis_holiday = False\nprint('可以休息:', is_weekend or is_holiday)\n\n# not: 取反\nis_raining = False\nprint('适合出门:', not is_raining)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "第四章：字符串操作",
+      "order": 4,
+      "sections": [
+        {
+          "id": "ch04-s01",
+          "title": "4.1 字符串基础",
+          "content": "## 字符串的创建与索引\n\n字符串可以用单引号 `'...'` 或双引号 `\"...\"` 创建。\n\n### 索引（下标）\n\n字符串中的每个字符都有一个位置编号，从 **0** 开始。也可以使用**负数索引**从右往左访问。\n\n```\n P  y  t  h  o  n\n 0  1  2  3  4  5   (正数索引)\n-6 -5 -4 -3 -2 -1   (负数索引)\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "text = 'Python'\n\n# 正数索引\nprint('第1个字符:', text[0])\nprint('第2个字符:', text[1])\n\n# 负数索引\nprint('最后一个字符:', text[-1])\nprint('倒数第二个:', text[-2])"
+            }
+          ]
+        },
+        {
+          "id": "ch04-s02",
+          "title": "4.2 字符串切片",
+          "content": "## 切片（Slice）\n\n切片语法：`字符串[开始:结束:步长]`\n\n- **开始**：起始索引（包含）\n- **结束**：结束索引（不包含）\n- **步长**：每隔几个字符取一个（默认为 1）",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "s = 'Hello World'\n\nprint('前5个字符:', s[0:5])\nprint('第3到第8个:', s[2:8])\nprint('从第7个开始:', s[6:])\nprint('前5个:', s[:5])\nprint('每隔一个字符:', s[::2])\nprint('反转字符串:', s[::-1])"
+            }
+          ]
+        },
+        {
+          "id": "ch04-s03",
+          "title": "4.3 字符串常用方法",
+          "content": "## 字符串常用方法\n\n| 方法 | 说明 |\n|------|------|\n| `upper()` | 转为大写 |\n| `lower()` | 转为小写 |\n| `strip()` | 去除两端空白 |\n| `replace(a, b)` | 替换子串 |\n| `split(sep)` | 按分隔符分割 |\n| `find(sub)` | 查找子串位置 |\n| `len(s)` | 获取字符串长度 |\n\n> 提示：字符串是**不可变**的，这些方法会返回新字符串，不会修改原字符串。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "text = '  Hello,Python,World  '\n\nprint('大写:', text.upper())\nprint('小写:', text.lower())\nprint('去空白:', text.strip())\nprint('替换:', text.replace('Python', 'Java'))\nprint('分割:', text.split(','))\nprint('长度:', len(text))\nprint('查找:', text.find('Python'))"
+            }
+          ]
+        },
+        {
+          "id": "ch04-s04",
+          "title": "4.4 f-string 格式化",
+          "content": "## f-string 格式化\n\nf-string 是 Python 3.6+ 引入的字符串格式化方式，使用 `f` 前缀，在字符串中直接用 `{变量}` 嵌入表达式。\n\n它比传统的 `%` 格式化和 `.format()` 更简洁、更直观。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "name = '小明'\nage = 20\nscore = 92.5\n\n# f-string 格式化\nprint(f'我叫{name}，今年{age}岁')\nprint(f'我的成绩是{score}分')\n\n# 可以直接写表达式\nprint(f'明年我就{age + 1}岁了')\n\n# 控制小数位数\npi = 3.1415926\nprint(f'π ≈ {pi:.2f}')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "第五章：条件判断",
+      "order": 5,
+      "sections": [
+        {
+          "id": "ch05-s01",
+          "title": "5.1 if 语句",
+          "content": "## if 语句\n\n`if` 语句用于根据条件决定是否执行某段代码。Python 使用**缩进**（通常 4 个空格）来表示代码块。\n\n### 基本语法\n\n```python\nif 条件:\n    条件为 True 时执行的代码\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "age = 20\n\nif age >= 18:\n    print('你已经成年了')\n    print('可以独立做决定')\n\nprint('这行代码始终会执行')"
+            }
+          ]
+        },
+        {
+          "id": "ch05-s02",
+          "title": "5.2 if-else 语句",
+          "content": "## if-else 语句\n\n`if-else` 提供了条件不成立时的备选方案：\n\n- `if` 后面的条件为 `True` → 执行 `if` 代码块\n- `if` 后面的条件为 `False` → 执行 `else` 代码块",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "score = 55\n\nif score >= 60:\n    print('及格，恭喜！')\nelse:\n    print('不及格，继续加油！')\n\n# 试试修改 score 的值看看结果变化"
+            }
+          ]
+        },
+        {
+          "id": "ch05-s03",
+          "title": "5.3 if-elif-else 多分支",
+          "content": "## if-elif-else 多分支判断\n\n当需要判断多个条件时，使用 `elif`（else if 的缩写）：\n\n```python\nif 条件1:\n    执行A\nelif 条件2:\n    执行B\nelif 条件3:\n    执行C\nelse:\n    执行D\n```\n\n从上到下依次检查条件，**第一个为 True 的分支会被执行**，其余分支跳过。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "score = 85\n\nif score >= 90:\n    print('优秀')\nelif score >= 80:\n    print('良好')\nelif score >= 70:\n    print('中等')\nelif score >= 60:\n    print('及格')\nelse:\n    print('不及格')\n\n# 试试修改 score = 73, 58, 95 看不同结果"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "第六章：循环",
+      "order": 6,
+      "sections": [
+        {
+          "id": "ch06-s01",
+          "title": "6.1 for 循环",
+          "content": "## for 循环\n\n`for` 循环用于**遍历**一个序列（如字符串、列表、range 等），依次取出每个元素。\n\n```python\nfor 变量 in 序列:\n    重复执行的代码\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 遍历字符串\nfor char in 'Python':\n    print(char)\n\nprint('---')\n\n# 遍历列表\nfruits = ['苹果', '香蕉', '橘子']\nfor fruit in fruits:\n    print(f'我喜欢吃{fruit}')"
+            }
+          ]
+        },
+        {
+          "id": "ch06-s02",
+          "title": "6.2 range() 函数",
+          "content": "## range() 函数\n\n`range()` 用于生成整数序列，常与 `for` 配合使用。\n\n- `range(n)` → 0, 1, 2, ..., n-1\n- `range(start, stop)` → start, start+1, ..., stop-1\n- `range(start, stop, step)` → start, start+step, ... (不含 stop)",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# range(5): 0 到 4\nprint('计数 1 到 5:')\nfor i in range(1, 6):\n    print(i)\n\nprint('---')\n\n# 步长为 2\nprint('偶数:')\nfor i in range(0, 10, 2):\n    print(i)\n\nprint('---')\n\n# 打印乘法表的一行\nn = 7\nfor i in range(1, 10):\n    print(f'{n} × {i} = {n * i}')"
+            }
+          ]
+        },
+        {
+          "id": "ch06-s03",
+          "title": "6.3 while 循环",
+          "content": "## while 循环\n\n`while` 循环在**条件为 True** 时重复执行代码块。当条件变为 `False` 时退出。\n\n⚠️ 注意：确保循环条件最终会变为 `False`，否则会造成**死循环**。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# while 循环计数\ncount = 1\nwhile count <= 5:\n    print(f'第{count}次')\n    count += 1  # 重要：改变条件变量\n\nprint('---')\n\n# 计算 1 到 100 的和\ntotal = 0\ni = 1\nwhile i <= 100:\n    total += i\n    i += 1\nprint(f'1+2+...+100 = {total}')"
+            }
+          ]
+        },
+        {
+          "id": "ch06-s04",
+          "title": "6.4 break 和 continue",
+          "content": "## break 和 continue\n\n- **`break`**：立即结束整个循环\n- **`continue`**：跳过本次循环的剩余代码，进入下一次循环",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# break: 找到目标就停止\nprint('break 示例:')\nfor i in range(1, 10):\n    if i == 5:\n        print('找到 5 了，停止！')\n        break\n    print(i)\n\nprint('---')\n\n# continue: 跳过偶数\nprint('continue 示例 - 只打印奇数:')\nfor i in range(1, 10):\n    if i % 2 == 0:\n        continue\n    print(i)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "第七章：列表与元组",
+      "order": 7,
+      "sections": [
+        {
+          "id": "ch07-s01",
+          "title": "7.1 列表基础",
+          "content": "## 列表（List）\n\n列表是 Python 中最常用的数据结构，用 `[]` 表示，可以存储任意类型的数据。\n\n列表是**可变**的（可以修改其中的元素）。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 创建列表\nnumbers = [1, 2, 3, 4, 5]\nmixed = [1, 'hello', 3.14, True]\nempty = []\n\nprint('数字列表:', numbers)\nprint('混合列表:', mixed)\nprint('第一个元素:', numbers[0])\nprint('最后一个:', numbers[-1])\nprint('列表长度:', len(numbers))"
+            }
+          ]
+        },
+        {
+          "id": "ch07-s02",
+          "title": "7.2 列表操作",
+          "content": "## 列表的常用操作\n\n| 方法 | 说明 |\n|------|------|\n| `append(x)` | 在末尾添加元素 |\n| `insert(i, x)` | 在指定位置插入 |\n| `remove(x)` | 删除第一个匹配元素 |\n| `pop(i)` | 删除并返回指定位置元素 |\n| `sort()` | 排序 |\n| `reverse()` | 反转 |\n\n列表也支持切片操作，和字符串切片语法相同。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "fruits = ['苹果', '香蕉']\nprint('初始:', fruits)\n\n# 添加元素\nfruits.append('橘子')\nprint('添加后:', fruits)\n\n# 插入元素\nfruits.insert(1, '葡萄')\nprint('插入后:', fruits)\n\n# 删除元素\nfruits.remove('香蕉')\nprint('删除后:', fruits)\n\n# 切片\nprint('前两个:', fruits[:2])\n\n# 排序\nnums = [3, 1, 4, 1, 5, 9, 2]\nnums.sort()\nprint('排序后:', nums)"
+            }
+          ]
+        },
+        {
+          "id": "ch07-s03",
+          "title": "7.3 列表遍历",
+          "content": "## 遍历列表\n\n多种方式遍历列表：\n\n1. `for item in list` — 直接遍历元素\n2. `for i in range(len(list))` — 通过索引遍历\n3. `for i, item in enumerate(list)` — 同时获取索引和元素",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "fruits = ['苹果', '香蕉', '橘子', '葡萄']\n\nprint('方式一：直接遍历元素')\nfor fruit in fruits:\n    print(fruit)\n\nprint('\\n方式二：通过索引遍历')\nfor i in range(len(fruits)):\n    print(f'第{i}个: {fruits[i]}')\n\nprint('\\n方式三：enumerate')\nfor i, fruit in enumerate(fruits):\n    print(f'{i}: {fruit}')"
+            }
+          ]
+        },
+        {
+          "id": "ch07-s04",
+          "title": "7.4 元组",
+          "content": "## 元组（Tuple）\n\n元组用 `()` 表示，与列表类似，但它是**不可变**的（创建后不能修改）。\n\n元组适用于：存储不应被修改的数据（如坐标、RGB 颜色值等）。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 创建元组\npoint = (3, 5)\nrgb = (255, 128, 0)\nsingle = (42,)  # 单元素元组需要加逗号！\n\nprint('坐标:', point)\nprint('x:', point[0], 'y:', point[1])\n\n# 元组解包\nx, y = point\nprint(f'x={x}, y={y}')\n\n# 以下代码会报错，因为元组不可修改：\n# point[0] = 10  # TypeError!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "第八章：字典与集合",
+      "order": 8,
+      "sections": [
+        {
+          "id": "ch08-s01",
+          "title": "8.1 字典基础",
+          "content": "## 字典（Dictionary）\n\n字典用 `{}` 表示，存储**键值对**（key-value pair）。通过键（key）来访问对应的值（value）。\n\n- 键必须是**不可变**类型（字符串、数字、元组）\n- 键是**唯一**的，不能重复",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 创建字典\nstudent = {\n    'name': '小明',\n    'age': 18,\n    'score': 95\n}\n\nprint('姓名:', student['name'])\nprint('年龄:', student['age'])\n\n# 添加新的键值对\nstudent['grade'] = '高三'\nprint('更新后:', student)\n\n# 使用 get() 安全访问（键不存在时返回 None）\nprint('电话:', student.get('phone', '未填写'))"
+            }
+          ]
+        },
+        {
+          "id": "ch08-s02",
+          "title": "8.2 字典操作",
+          "content": "## 字典的常用操作\n\n| 操作 | 说明 |\n|------|------|\n| `d[key] = value` | 添加/修改键值对 |\n| `d.pop(key)` | 删除键值对 |\n| `d.keys()` | 获取所有键 |\n| `d.values()` | 获取所有值 |\n| `d.items()` | 获取所有键值对 |\n| `key in d` | 检查键是否存在 |",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "info = {'name': '小红', 'age': 22, 'city': '北京'}\n\n# 遍历所有键值对\nfor key, value in info.items():\n    print(f'{key}: {value}')\n\nprint('---')\n\n# 检查键是否存在\nif 'age' in info:\n    print('age 存在，值为:', info['age'])\n\n# 删除键\ndel info['city']\nprint('删除 city 后:', info)"
+            }
+          ]
+        },
+        {
+          "id": "ch08-s03",
+          "title": "8.3 集合",
+          "content": "## 集合（Set）\n\n集合也用 `{}` 表示，但它是**无序**、**不重复**的元素集合。常用于去重和集合运算。\n\n```python\ns = {1, 2, 3, 3, 2, 1}  # 实际为 {1, 2, 3}\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 创建集合（自动去重）\nnums = {1, 2, 3, 2, 1, 4, 5, 3}\nprint('自动去重:', nums)\n\n# 添加和删除\nnums.add(6)\nnums.remove(2)\nprint('操作后:', nums)\n\n# 集合运算\na = {1, 2, 3, 4}\nb = {3, 4, 5, 6}\nprint('交集:', a & b)\nprint('并集:', a | b)\nprint('差集:', a - b)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "第九章：函数",
+      "order": 9,
+      "sections": [
+        {
+          "id": "ch09-s01",
+          "title": "9.1 定义和调用函数",
+          "content": "## 函数\n\n函数是一段可以**重复使用**的代码块，使用 `def` 关键字定义。\n\n```python\ndef 函数名(参数):\n    '''文档字符串'''\n    函数体\n    return 返回值\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 定义一个简单函数\ndef greet():\n    print('你好，欢迎学习 Python！')\n\n# 调用函数\ngreet()\ngreet()  # 可以多次调用\n\nprint('---')\n\n# 带参数的函数\ndef greet_person(name):\n    print(f'你好，{name}！')\n\ngreet_person('小明')\ngreet_person('小红')"
+            }
+          ]
+        },
+        {
+          "id": "ch09-s02",
+          "title": "9.2 返回值",
+          "content": "## 返回值\n\n使用 `return` 语句从函数中返回结果。函数执行到 `return` 时立即结束。\n\n如果没有 `return` 语句，函数默认返回 `None`。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 有返回值的函数\ndef add(a, b):\n    return a + b\n\ndef max_num(a, b):\n    if a > b:\n        return a\n    else:\n        return b\n\nresult = add(3, 5)\nprint('3 + 5 =', result)\n\nprint('较大值:', max_num(10, 20))\n\n# 返回多个值（实际上是元组）\ndef get_info():\n    return '小明', 20, '北京'\n\nname, age, city = get_info()\nprint(f'{name}, {age}岁, 来自{city}')"
+            }
+          ]
+        },
+        {
+          "id": "ch09-s03",
+          "title": "9.3 参数类型",
+          "content": "## 函数的参数类型\n\n### 默认参数\n给参数指定默认值，调用时可省略。\n\n### 关键字参数\n调用时通过参数名指定值，顺序可以任意。\n\n注意：**默认参数必须放在非默认参数后面**。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 默认参数\ndef greet(name, greeting='你好'):\n    print(f'{greeting}，{name}！')\n\ngreet('小明')              # 使用默认值\ngreet('Tom', greeting='Hello')  # 覆盖默认值\n\nprint('---')\n\n# 关键字参数（顺序可任意）\ndef describe(name, age, city):\n    print(f'{name}, {age}岁, 来自{city}')\n\ndescribe(city='上海', age=25, name='小红')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "title": "第十章：综合练习",
+      "order": 10,
+      "sections": [
+        {
+          "id": "ch10-s01",
+          "title": "10.1 列表推导式",
+          "content": "## 列表推导式（List Comprehension）\n\n列表推导式是一种简洁的创建列表的方式，可以在一行代码中完成循环和条件判断。\n\n```python\n[表达式 for 变量 in 序列 if 条件]\n```",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 生成 1 到 10 的平方数\nsquares = [x ** 2 for x in range(1, 11)]\nprint('平方数:', squares)\n\n# 带条件的推导式\nevens = [x for x in range(1, 21) if x % 2 == 0]\nprint('偶数:', evens)\n\n# 字符串操作\nnames = ['alice', 'bob', 'charlie']\nupper_names = [name.upper() for name in names]\nprint('大写:', upper_names)"
+            }
+          ]
+        },
+        {
+          "id": "ch10-s02",
+          "title": "10.2 猜数字游戏",
+          "content": "## 综合练习：猜数字游戏\n\n让我们运用学过的知识来实现一个猜数字游戏。\n\n提示：以下代码使用了 `random` 模块来生成随机数，`int()` 来转换类型。在沙箱环境中你可以修改代码来测试。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "import random\n\n# 生成 1-100 的随机数\ntarget = random.randint(1, 100)\nprint('我想了一个 1-100 之间的数字，猜猜看！')\n\n# 模拟猜测过程\nguesses = [50, 25, 75, 62, 68, 65]  # 尝试这些数字\n\nfor guess in guesses:\n    print(f'\\n你猜: {guess}')\n    if guess > target:\n        print('太大了！')\n    elif guess < target:\n        print('太小了！')\n    else:\n        print('恭喜你，猜对了！')\n        break\n\nprint(f'\\n答案是: {target}')"
+            }
+          ]
+        },
+        {
+          "id": "ch10-s03",
+          "title": "10.3 文件操作入门",
+          "content": "## 文件操作\n\nPython 使用 `open()` 函数打开文件，使用 `with` 语句可以自动关闭文件。\n\n```python\nwith open('文件名', '模式') as f:\n    操作文件\n```\n\n常用模式：`'r'` 读，`'w'` 写，`'a'` 追加。\n\n> ⚠️ 在沙箱环境中，不允许写入文件。以下示例展示只读思路。",
+          "codeBlocks": [
+            {
+              "index": 0,
+              "initialCode": "# 文件操作的基本语法示例\n# 注意：沙箱环境中限制了文件写入，这里展示语法\n\n# 读取文件\n# with open('example.txt', 'r', encoding='utf-8') as f:\n#     content = f.read()\n#     print(content)\n\n# 按行读取\n# with open('example.txt', 'r', encoding='utf-8') as f:\n#     for line in f:\n#         print(line.strip())\n\nprint('文件操作语法示例')\nprint('with open(\"文件\", \"r\") as f:')\nprint('    content = f.read()')"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
